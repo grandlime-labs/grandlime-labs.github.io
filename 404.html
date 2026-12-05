@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Not found</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<script>
+  // Old project site /openai-exit-kit/* moved to /retire-radar/* (the repo was renamed).
+  // Preserve path, query and hash. Only paths under /openai-exit-kit/ are redirected, so there is no loop.
+  (function () {
+    var m = location.pathname.match(/^\/openai-exit-kit(\/.*)?$/);
+    if (m) {
+      var rest = (m[1] || "/").replace(/^\//, "");
+      location.replace("https://grandlime-labs.github.io/retire-radar/" + rest + location.search + location.hash);
+    }
+  })();
+</script>
+</head>
+<body>
+<h1>Page not found</h1>
+<p><a href="https://grandlime-labs.github.io/">GrandLime Labs projects</a></p>
+</body>
+</html>
